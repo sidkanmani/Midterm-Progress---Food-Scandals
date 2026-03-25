@@ -1,0 +1,127 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Food Scandals</title>
+		<!--<link rel="stylesheet" href="css/simple.css"> -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+  		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  		<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@400;500&family=Special+Elite&display=swap" rel="stylesheet">
+  		<link rel="stylesheet" href="css/simple.css">
+	</head>
+
+	<body>
+		<!--Header-->
+		<header>
+			<!--need nav menu here-->
+			<h1><span>Food</span> Scandals</h1>
+			<nav>
+				<a href="index.html" aria-current="page">Home</a>
+				<!--in about and spill's htmls respectively remember to move the aria-current="page" portion to about or spill respectively. If you put aria-current for all of them then all three would be highlighted which wouldn't make sense because you're only on one page at a time-->
+				<a href="about.html">About</a>
+				<a href="spill.html">Spill</a>
+			</nav>
+		</header>
+		
+		<main>
+			<div class="home-intro">
+				<h2>The Debacle Box</h2>
+				<p> Peruse profiles of delicious foods and the drama they've endured. </p>
+			</div>
+			<!---RECIPE BOX DIV-->
+			<div
+				class="box-scene"
+				id="boxScene"
+				role="button"
+				tabindex="0"
+				aria-label="Open the debacle box"
+				title="Click to open"
+				onclick="toggleBox()"
+				onkeydown="if(event.key==='Enter'||event.key===' ')toggleBox"
+			>
+				<div class="recipe-box" id="recipeBox">
+        			<div class="box-body">
+         				<div class="box-tabs">
+            				<div class="box-tab">A–E</div>
+            				<div class="box-tab">F–N</div>
+            				<div class="box-tab">O–Z</div>
+         				 </div>
+        			</div>
+        			<div class="box-lid"></div>
+				</div>
+      		</div>
+    		<p class="box-hint" id="boxHint">☝ Click to open the box</p>
+			</main>
+
+			<!-- CARD TRAY (shown after box opens)
+    		<div class="card-tray-wrapper" id="cardTray">
+     			<p class="tray-label">16 foods · alphabetical order · click a card to read</p>
+
+      			<div class="card-tray" id="trayScroll" role="list">
+        		-- Cards injected by JS -->
+      			<!-- </div>
+
+     			<div class="tray-nav" aria-label="Scroll cards">
+       				<button class="tray-arrow" onclick="scrollTray(-1)" aria-label="Scroll left">←</button>
+        			<button class="tray-arrow" onclick="scrollTray(1)"  aria-label="Scroll right">→</button>
+      			</div>
+    		</div> 
+  		</main> -->
+				<!-- ─── EXPANDED CARD OVERLAY ─── -->
+ 				<!-- <div class="card-overlay" id="cardOverlay" role="dialog" aria-modal="true" aria-labelledby="expandedTitle">
+   					<div class="card-expanded" id="cardExpanded">
+      					<div class="expanded-header">
+        					<span class="expanded-label">Food Scandals · Debacle File</span>
+        					<button class="close-btn" onclick="closeCard()" aria-label="Close card">✕</button>
+      					</div>
+      					<div class="expanded-body" id="expandedBody">
+        filled by JS -->
+      <!-- </div>
+    </div>  
+  </div> -->
+		<!-- ─── FOOTER ─── -->
+		<footer>
+			<p>Website made by comedian, Sidikha Ashraf.</p>
+		</footer>
+	</body>
+</html>
+
+<!--NOTES-->
+	<!-- the card overlay parts of the code are from claude and rely on some javascript that I have yet to understand, but i put it in here as a suggestion of one way interactivity could work in a scrollable tray format. the suggested claude format is nice because the card pops up and expands without needing a seperate collection page. That being said, I want to next, experiment with a grid page on collections displaying all the index cards at once.-->
+
+<!--SCRAP BRAINSTORMING NOTES-->
+	<!--need closed interactive 3d recipe box here, if you click it, it leads to another page with index cards in a grid turned over. Each index card has a picture of a food. If you click on a card it flips the card over and brings it to the center for the visitor to read the debacle notes related to that food-->
+	<!--i was thinking of a food color scheme like ketchup, mustard, sriracha mayo, but then it wasn't giving mysterious and felt distracting and overtly clown like so went with investigative color scheme instead (rust, cream, gold for ironic seriousness)-->
+			<!-- 
+				I want the style of the body to be a san-serif font
+
+				sample link
+					<a href="https://www.wikipedia.org/">Go to Wikipedia</a>!
+
+				<h2>Debacle Box Contents</h2>
+					<p>Organized in food name alphabetical order</p>
+
+					<ul>
+						<li>Alfredo Sauce</li>
+						<li>Banana</li>
+						<li>Basmati Rice</li>
+						<li>Chai</li>
+						<li>Chowder</li>
+						<li>Congee</li>
+						<li>Curry Leaves</li>
+						<li>Gerber's Apple Sauce</li>
+						<li>New York Cheesecake</li>
+						<li>Matcha</li>
+						<li>Molasses</li>
+						<li>Mustard Oil</li>
+						<li>Spongies</li>
+						<li>Subway Tuna Sandwich</li>
+						<li>Tumeric</li>
+						<li>Worcestshire Sauce</li>
+					</ul>
+
+					Sample photo linking
+					<h3>Matcha</h3>
+					<img src="images/matcha.jpeg" alt="Photograph of a matcha latte in a teacup." width="200"; height="150">
+					<p>Photo by Jason Leung on Unsplash</p> -->

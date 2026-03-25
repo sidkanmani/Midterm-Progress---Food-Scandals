@@ -1,0 +1,118 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Spill-Food Scandals</title>
+		<!--<link rel="stylesheet" href="css/simple.css"> -->
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+  		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  		<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=DM+Sans:wght@400;500&family=Special+Elite&display=swap" rel="stylesheet">
+  		<link rel="stylesheet" href="css/simple.css">
+	</head>
+
+	<body>
+		<!--Header-->
+		<header>
+			<!--need nav menu here-->
+			<h1><span>Food</span> Scandals</h1>
+			<nav>
+				<a href="index.html">Home</a>
+				<a href="about.html">About</a>
+				<a href="spill.html"aria-current="page">Spill</a>
+			</nav>
+		</header>
+		
+		<main>
+			<div class="home-intro">
+				<h2>Spill!</h2>
+				<p>If  only Food Scandals was a comedic docuseries staring Sidikha. Sound like a good idea? Know how to make that happen? Have any leads on a juicy or funny or downright messy and outrageous food scandal? Well then, Spill! </p>
+			</div>
+			
+			<div class="contact-card">
+      		<div class="contact-card-header">Food Scandals · Contact Form</div>
+
+      		<!-- FORM -->
+     		 <form id="contactForm" novalidate>
+
+        	<div class="field">
+          		<label for="name">Your Name</label>
+          		<input
+            		type="text"
+            		id="name"
+            		name="name"
+            		placeholder="e.g. Julia Child"
+            		autocomplete="name"
+           			required
+				>
+        		</div>
+
+        	<div class="field">
+          		<label for="email">Your Email</label>
+          		<input
+           			type="email"
+            		id="email"
+            		name="email"
+            		placeholder="e.g. julia@example.com"
+            		autocomplete="email"
+            		required
+				>
+        	</div>
+
+        	<div class="field">
+          		<label for="subject">What's This About?</label>
+          		<select id="subject" name="subject">
+            	<option value="">— Pick one —</option>
+            	<option value="tip">I have a food scandal tip</option>
+            	<option value="correction">I have a correction</option>
+            	<option value="collab">I want to collaborate</option>
+            	<option value="other">Something else entirely</option>
+          		</select>
+        	</div>
+
+       		<div class="field">
+          		<label for="message">Your Message</label>
+          		<textarea
+            	id="message"
+            	name="message"
+            	placeholder="Tell me everything…"
+            	required
+          		></textarea>
+        	</div>
+
+        	<button type="submit" class="submit-btn">Send It ↗</button>
+
+        	<p class="form-note">No spam. Just scandals, please.</p>
+      		</form>
+
+      <!-- SUCCESS MESSAGE (shown after submit) 
+      <div class="success-msg" id="successMsg">
+        <p>Message received. ☕</p>
+        <p>Thanks for spilling — I'll be in touch if the tea is hot enough.</p>
+      </div>
+	  include this div once i figure out how to include javascript to make this form actually functional
+	-->
+
+    	</div>
+		</main>
+
+		<!-- ─── FOOTER ─── -->
+		<footer>
+			<p>Website made by comedian, Sidikha Ashraf.</p>
+		</footer>
+		
+		<!--
+		<script>
+    	// javascript claude suggested to use to make submitting through the form functional
+		//Shows a success message on submit.
+    	// To actually send emails, replace this with a form service
+    	// like Formspree, Netlify Forms, or EmailJS.
+    		document.getElementById('contactForm').addEventListener('submit', function(e) {
+      		e.preventDefault();
+      		this.style.display = 'none';
+      		document.getElementById('successMsg').classList.add('visible');
+    	});
+  		</script>
+		-->
+	</body>
+</html>
